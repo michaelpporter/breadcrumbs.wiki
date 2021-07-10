@@ -1,0 +1,1 @@
+Welcome to the Breadcrumbs wiki! Here you can find more detailed explanations of the various functions of Breadcrumbs.

@@ -1,5 +1,3 @@
-## Implied Relationships
-
 So, we can manually create hierarchies in the vault using the 3 [relationship types](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships#Basics). These are called Real Relationships, those that you explicitly type out in a note.
 
 But there is a second kind of relationship, _implied_ relationships.

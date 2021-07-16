@@ -9,6 +9,8 @@ These are borken down into:
 
 ## Metadata Field Names
 
+Here is where you set the names you will use to create the various [relationships](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships---Basics) in your vault.
+
 ### Parent Metadata Field
 
 The key name you use as the parent field.
@@ -29,6 +31,8 @@ Enter an integer number of seconds to wait before Breadcrumbs auto-refreshes its
 
 ## Matrix/List View
 
+These settings apply to the [Matrix/List View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views)
+
 ### Show Matrix or List view by default
 
 When Obsidian first loads, which view should it show? On = Matrix, Off = List
@@ -42,6 +46,8 @@ This changes the headers in matrix/list view. You can have the headers be the li
 Show whether a link is real or implied. A real link is one you explicitly put in a note. E.g. parent:: [[Note]]. An implied link is the reverse of a real link. For example, if A is the real parent of B, then B must be the implied child of A.
 
 ## Trail/Grid View
+
+These settings apply to the [Trail/Grid View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views)
 
 ### Show Breadcrumbs
 
@@ -72,6 +78,8 @@ The text to display when no path to the index note was found, or when the curren
 Should the breadcrumbs trail adjust its width to the readable line length, or use as much space as possible? On = use readable line length.
 
 ## Debugging
+
+Enabling these settings will help in debugging any issues you may be having. If everything is working as expected, you can leave these off.
 
 ### Debug Mode
 

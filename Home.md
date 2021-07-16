@@ -5,4 +5,4 @@ You supply the structure, Breadcrumbs helps you see and navigate it.
 
 The first and most important topic is [relationships](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships---Basics). This is how you create the structure. 
 
-Once a hierarchy is in place, you can use two different [views](https://github.com/SkepticMystic/breadcrumbs/wiki/Home/views) to visualise it.
+Once a hierarchy is in place, you can use two different [views](https://github.com/SkepticMystic/breadcrumbs/wiki/Views) to visualise it.

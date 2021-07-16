@@ -1,5 +1,5 @@
 Breadcrumbs comes with many settings to let you customise your experience with it.
-These are borken down into:
+These are broken down into:
 
 - Metadata Field Names
 - General Settings
@@ -65,7 +65,7 @@ The note that all of your other notes lead back to. The parent of all your paren
 
 If multiple paths are found going up the parent tree, should all of them be shown by default, or only the shortest? On = all, off = shortest
 
-### Breadcrumb trail seperator
+### Breadcrumb trail separator
 
 The character to show between crumbs in the breadcrumb trail. The default is '→'
 

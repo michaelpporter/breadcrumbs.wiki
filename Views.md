@@ -12,3 +12,17 @@ There are two visualisations of these paths, the Path view (1), and the Grid vie
 ![](https://i.imgur.com/FbMLEys.png)
 
 You can show one or the other, both, or neither. You can change this in [settings](https://github.com/SkepticMystic/breadcrumbs/wiki/settings)
+
+## List/Matrix View
+
+The second view, as seen in the right side of the top image, shows the immediate neighbours of the current note.
+
+You can switch between a Matrix view:
+
+![](https://i.imgur.com/JmHoqu9.png)
+
+And a List view:
+
+![](https://i.imgur.com/Bd9ZtdT.png)
+
+Both show the same information.

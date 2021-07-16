@@ -1,3 +1,14 @@
+Breadcrumbs comes with many settings to let you customise your experience with it.
+These are borken down into:
+
+- Metadata Field Names
+- General Settings
+- Matrix/List View
+- Trail/Grid View
+- Debugging
+
+## Metadata Field Names
+
 ### Parent Metadata Field
 
 The key name you use as the parent field.
@@ -10,9 +21,13 @@ The key name you use as the sibling field.
 
 The key name you use as the child field.
 
+## General Settings
+
 ### Refresh Interval
 
 Enter an integer number of seconds to wait before Breadcrumbs auto-refreshes its data. This would update the matrix view and the trail if either are affected. (Set to 0 to disable autorefreshing)
+
+## Matrix/List View
 
 ### Show Matrix or List view by default
 
@@ -25,6 +40,8 @@ This changes the headers in matrix/list view. You can have the headers be the li
 ### Show Relationship Type
 
 Show whether a link is real or implied. A real link is one you explicitly put in a note. E.g. parent:: [[Note]]. An implied link is the reverse of a real link. For example, if A is the real parent of B, then B must be the implied child of A.
+
+## Trail/Grid View
 
 ### Show Breadcrumbs
 
@@ -53,6 +70,8 @@ The text to display when no path to the index note was found, or when the curren
 ### Respect Readable Line Length
 
 Should the breadcrumbs trail adjust its width to the readable line length, or use as much space as possible? On = use readable line length.
+
+## Debugging
 
 ### Debug Mode
 

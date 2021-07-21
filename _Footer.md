@@ -1,0 +1,1 @@
+Next: [Implied Relationships](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships---Implied)

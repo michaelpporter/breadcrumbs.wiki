@@ -1,4 +1,4 @@
-The `Create Index` button can be found next to the `Matrix`/`List` button in the [Matrix/List View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view)
+The `Create Index` button can be found next to the `Matrix`/`List` button in the [[Matrix/List View|Views#listmatrix-view]]
 
 ![](https://i.imgur.com/GwMV8t0.png)
 
@@ -48,4 +48,4 @@ University
   - [[N1E.SPSS]]
 ```
 
-The [[Settings#create-index|settings]] for this functionality can change how it generates the index.
+The [[settings|Settings#create-index]] for this functionality can change how it generates the index.

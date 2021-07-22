@@ -11,7 +11,7 @@ There are two visualisations of these paths, the Path view (1), and the Grid vie
 
 ![](https://i.imgur.com/FbMLEys.png)
 
-You can show one or the other, both, or neither. You can change this in [settings](https://github.com/SkepticMystic/breadcrumbs/wiki/settings)
+You can show one or the other, both, or neither. You can change this in [[settings]]
 
 ## List/Matrix View
 

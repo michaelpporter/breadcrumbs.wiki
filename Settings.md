@@ -9,7 +9,7 @@ These are broken down into:
 
 ## Metadata Field Names
 
-Here is where you set the names you will use to create the various [relationships](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships---Basics) in your vault.
+Here is where you set the names you will use to create the various [[relationships|Relationships---Basics]] in your vault.
 
 ### Parent Metadata Field
 
@@ -31,7 +31,7 @@ Enter an integer number of seconds to wait before Breadcrumbs auto-refreshes its
 
 ## Matrix/List View
 
-These settings apply to the [Matrix/List View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views)
+These settings apply to the [[Matrix/List View|Views#listmatrix-view]]
 
 ### Show Matrix or List view by default
 
@@ -47,7 +47,7 @@ Show whether a link is real or implied. A real link is one you explicitly put in
 
 ## Trail/Grid View
 
-These settings apply to the [Trail/Grid View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views)
+These settings apply to the [[Trail/Grid View|Views#trailgrid-view]]
 
 ### Show Breadcrumbs
 
@@ -79,7 +79,7 @@ Should the breadcrumbs trail adjust its width to the readable line length, or us
 
 ## Create Index
 
-Settings for the [Create Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create Index) functionality
+Settings for the [[Create Index]] functionality
 
 ### Wikilink Brackets
 

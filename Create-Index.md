@@ -6,4 +6,4 @@ Clicking it will copy an auto-generated index/table-of-contents to your clipboar
 
 The index is a nested markdown list of all the notes going down the `children` tree. It will show the current note's children, all those notes' children, all _those_ notes' children, and so on, until there are no more children.
 
-There is a [setting](https://github.com/SkepticMystic/breadcrumbs/wiki/Settings#wikilinks-brackets) to enable/disable wikilink brackets around the generated list.
+The [settings](https://github.com/SkepticMystic/breadcrumbs/wiki/Settings#create-index) for this functionality can change how it generates the index.

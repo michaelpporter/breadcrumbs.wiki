@@ -4,7 +4,7 @@ Breadcrumbs comes with two distinct views, the Trail view at the top of a note (
 
 Each view has two alternate visualisations.
 
-## Trail View
+## Trail/Grid View
 
 The trail view shows all the paths going up the `parent` tree.
 There are two visualisations of these paths, the Path view (1), and the Grid view (2)

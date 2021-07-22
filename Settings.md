@@ -77,6 +77,14 @@ The text to display when no path to the index note was found, or when the curren
 
 Should the breadcrumbs trail adjust its width to the readable line length, or use as much space as possible? On = use readable line length.
 
+## Create Index
+
+Settings for the [Create Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create Index) functionality
+
+### Wikilink Brackets
+
+Whether or not to add wikilink brackets around the items of the generated index
+
 ## Debugging
 
 Enabling these settings will help in debugging any issues you may be having. If everything is working as expected, you can leave these off.

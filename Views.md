@@ -26,3 +26,9 @@ And a List view:
 ![](https://i.imgur.com/Bd9ZtdT.png)
 
 Both show the same information.
+
+## Stats View
+
+This view will open automatically on the right side leaf, with an "Info" icon.
+
+It shows various statistics about the different hierarchies used in your vault.

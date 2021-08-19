@@ -32,3 +32,16 @@ Both show the same information.
 This view will open automatically on the right side leaf, with an "Info" icon.
 
 It shows various statistics about the different hierarchies used in your vault.
+
+## Visualisation View
+
+This view can be opened by clicking the Dice icon on the left ribbon labelled "Breadcrumbs Visualisation".
+
+It will open a modal with various settings at the top, and a space below for the visualisation.
+
+The settings available for the view are as follows:
+
+1. Type
+2. Relation
+3. Close Implied
+4. No Unlinked

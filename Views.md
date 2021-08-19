@@ -39,9 +39,33 @@ This view can be opened by clicking the Dice icon on the left ribbon labelled "B
 
 It will open a modal with various settings at the top, and a space below for the visualisation.
 
+### Settings
+
 The settings available for the view are as follows:
 
 1. Type
 2. Relation
 3. Close Implied
 4. No Unlinked
+
+
+#### Type
+
+Choose the visualisation to show. Find a list of visualisations below the settings heading.
+
+#### Relation
+
+Which relationship should be displayed?
+
+1. Parent
+2. Sibling
+3. Child
+
+#### Close Implied
+
+Should the visualisation show the implied relation?
+If you chose the Parent relation, for example, should the visualisation fill in all implied parents, or only show real parents?
+
+#### No Unlinked
+
+Show nodes with no incoming or outgoing links (called orphans in Obsidian graph view)

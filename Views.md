@@ -73,7 +73,7 @@ Which relationship should be displayed?
 2. Sibling
 3. Child
 
-If you have multiple [[hierarchy|Hierarchies]], each of the ↑, →, and ↓ relations will be merged into one for the visualisation view.
+If you have multiple [[hierarchies|Hierarchies]], each of the ↑, →, and ↓ relations will be merged into one for the visualisation view.
 So if you have two hierarchies `↑: up →: ↓: down` and `↑: parent →: ↓: child`, then `up` and `parent` will be merged into one, and `down` and `child` will be merged into one.
 
 #### Close Implied

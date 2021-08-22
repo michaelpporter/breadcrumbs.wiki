@@ -3,7 +3,7 @@ Breadcrumbs supports multiple, separate hierarchies.
 This means that you can have more than one structure in your vault, distinct from the others.
 Each structure by itself, follows the rules laid out in [[Relationships Basics]].
 
-To create your hierarchies, go to the settings tab, and open the first dropdown called "Hierarchies.
+To create your hierarchies, go to the [[settings]] tab, and open the first dropdown called "Hierarchies.
 You will see something like this:
 
 ![](https://i.imgur.com/psufDaJ.png)
@@ -14,8 +14,9 @@ Click the `+` button to add a new, empty hierarchy:
 
 ![](https://i.imgur.com/UPbATWI.png)
 
-In it, you can add in the field names you use to denote each direction/relation in your vault.
-↑: Parent, →: Sibling, ↓: Child.
+In it, you can add in the field names you use to denote each [[direction|Relationships Basic#directions]] in your vault.
+
+`↑: Parent, →: Sibling, ↓: Child`
 
 Once you've added in your fields, click the red "Save" button to lock it in.
 

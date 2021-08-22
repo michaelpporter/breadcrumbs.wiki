@@ -1,10 +1,10 @@
-The `Create Index` button can be found next to the `Matrix`/`List` button in the [[Matrix/List View|Views#listmatrix-view]]
+The `Create Index` commands can be found in the command palette as `Breadcrumbs: Copy a local index to the clipboard `and `Breadcrumbs: Copy a global index to the clipboard`
 
-![](https://i.imgur.com/GwMV8t0.png)
+Running these will copy an auto-generated index/table-of-contents to your clipboard.
 
-Clicking it will copy an auto-generated index/table-of-contents to your clipboard (the warning is there so you know it will clear your clipboard).
+## Local Index
 
-The index is a nested markdown list of all the notes going down the `children` tree. It will show the current note's children, all those notes' children, all _those_ notes' children, and so on, until there are no more children.
+The local index is a nested markdown list of all the notes going down the `children` tree, starting from the **current note** (local index). It will show the current note's children, all those notes' children, all _those_ notes' children, and so on, until there are no more children.
 
 For example, my university note has my semester module's as immediate children, and each of those modules has assignments: 
 
@@ -47,5 +47,11 @@ University
   - [[N1A2.SPSS]]
   - [[N1E.SPSS]]
 ```
+
+## Global Index
+
+The global index does the same thing as the local index, expect it does it for every [[sink|Terminology#Sink]] in the parent tree (ie. all those notes that don't have parents; at the "top" of the parent tree).
+
+## Customisation
 
 The [[settings|Settings#create-index]] for this functionality can change how it generates the index.

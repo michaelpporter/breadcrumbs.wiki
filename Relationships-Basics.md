@@ -2,7 +2,7 @@ Breadcrumbs works by reading the manually created relationships in your vault.
 I'm going to use the terms `parents`, `siblings` and `children` to refer to these relations, but you can call them whatever you want in your vault.
 
 If you want note `A` to be the parent of note `B`, then you can put the following into the frontamtter of note `B`: `parent: [[A]]`.
-Now Breadcrumbs will see show this relation:
+Now Breadcrumbs will see this relation:
 
 ![](https://i.imgur.com/2SxovA0.png)
 

@@ -14,7 +14,7 @@ Click the `+` button to add a new, empty hierarchy:
 
 ![](https://i.imgur.com/UPbATWI.png)
 
-In it, you can add in the field names you use to denote each [[direction|Relationships Basic#directions]] in your vault.
+In it, you can add in the field names you use to denote each [[direction|Relationships-Basics#directions]] in your vault.
 
 `↑: Parent, →: Sibling, ↓: Child`
 

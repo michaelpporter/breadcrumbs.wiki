@@ -78,7 +78,7 @@ So if you have two hierarchies `↑: up →: ↓: down` and `↑: parent →: �
 
 #### Close Implied
 
-Should the visualisation show the [[implied relation|Relationships --- Implied]]?
+Should the visualisation show the [[implied relation|Relationships Implied]]?
 If you chose the Parent relation, for example, should the visualisation fill in all implied parents, or only show real parents?
 
 #### No Unlinked

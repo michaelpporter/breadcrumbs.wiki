@@ -1,7 +1,7 @@
 Breadcrumbs supports multiple, separate hierarchies.
 
 This means that you can have more than one structure in your vault, distinct from the others.
-Each structure by itself, follows the rules laid out in [Relationships Basics](https://github.com/SkepticMystic/breadcrumbs/wiki/Relationships---Basics).
+Each structure by itself, follows the rules laid out in [[Relationships Basics]].
 
 To create your hierarchies, go to the settings tab, and open the first dropdown called "Hierarchies.
 You will see something like this:

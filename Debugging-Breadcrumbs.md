@@ -23,3 +23,5 @@ Press the Refresh Index button and see if any errors appear (Make sure to open u
 If you do get an error related to Breadcrumbs, you can send me the console log so we can try get it working again.
 
 It is also helpful if you click the link `VM123:456`. This will show you where the Javascript failed. You can send this to me as well.
+
+![](https://i.imgur.com/8FSidTd.png)

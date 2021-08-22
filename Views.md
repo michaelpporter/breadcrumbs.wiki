@@ -1,4 +1,4 @@
-Breadcrumbs comes with two distinct views, the Trail view at the top of a note (1), and the Matrix view on the side of a note (2).
+The two main views you'll use are the Trail view at the top of a note (1), and the Matrix view on the side of a note (2).
 
 ![](https://i.imgur.com/2LC2Vc5.png)
 
@@ -27,11 +27,23 @@ And a List view:
 
 Both show the same information.
 
+### Multiple Hierarchies
+
+If you have more than one [[hierarchy|Hierarchies]] in your settings, the list/matrix view will show each of them separately
+
 ## Stats View
 
 This view will open automatically on the right side leaf, with an "Info" icon.
 
 It shows various statistics about the different hierarchies used in your vault.
+
+![](https://i.imgur.com/Lt4uQpB.png)
+
+### Hovering over the cells
+
+If you hover your mouse over all of the numbers, you can see a list of the nodes/edges in that hierarchy, in that specific direction.
+
+If you click on that cell, it will copy the list to your clipboard
 
 ## Visualisation View
 

@@ -5,15 +5,18 @@ To use this new feature, go to the "Hierarchy Notes" settings tab to tell Breadc
 
 1. Which notes to look at, and
 2. Which type of ↑ relation to treat the items as.
-3. Which type of ↓ relation to treat the items as.
 
-(For 2. and 3., you can give it one, or the other, neither, or both. It will only fill in the relations you give it)
+## Example
 
-## Indentation
+This example will add the listed items to the Breadcrumbs hierarchy.
 
-You will need to use indentation to indicate the child structure. You can use any number of tabs or spaces for each level of depth, but just be consistent.
+`1` is the parent of `1.1` and `1.2`.
 
-Here is a working example:
+`1.1` has no children.
+
+`1.2` is the parent of `1.2.1`, `1.2.2`, and `1.2.3`.
+
+and so on...
 
 ```md
 - [[1]]
@@ -29,12 +32,12 @@ Here is a working example:
     - [[2.1.1]]
       - [[2.1.1.1]]
 ```
-As long as all the columns are in line, things should work.
 
 ## Other content in the hierarchy note
 
-Currently, the hierarchy note can have markdown list items `- [[A]]`, blanks lines, and yaml frontmatter. 
-So this example is also allowed:
+Breadcrumbs only considers list items, so you can have any other content in the note, as long as Obsidian can tell what the parent of each item is.
+
+So this is allowed:
 ```md
 ---
 parent: [[A]]
@@ -48,3 +51,18 @@ parent: [[A]]
 
   - [[1.3]]
 ```
+
+## Specifying Different Up Fields
+
+You can tell Breadcrumbs to override the default up field name, by putting the field name you want before the note:
+```md
+- [[1]]
+  - parent [[1.1]]
+  - up [[1.2]]
+  - top [[1.3]]
+```
+
+Will mean:
+- `1.1 -parent-> 1`
+- `1.2 -up-> 1`
+- `1.3 -top-> 1`

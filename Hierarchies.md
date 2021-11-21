@@ -6,23 +6,20 @@ Each structure by itself, follows the rules laid out in [[Relationships Basics]]
 To create your hierarchies, go to the [[settings]] tab, and open the first dropdown called "Hierarchies.
 You will see something like this:
 
-![](https://i.imgur.com/psufDaJ.png)
+![](https://i.imgur.com/7B0poIi.png)
 
-Showing that you don't currently have any hierarchies.
 
 Click the `+` button to add a new, empty hierarchy:
 
-![](https://i.imgur.com/UPbATWI.png)
+In it, you can add in the field names you use to denote each [[direction|Relationships-Basics#directions]] in your vault. Open the dropdown to show the input boxes for each direction:
 
-In it, you can add in the field names you use to denote each [[direction|Relationships-Basics#directions]] in your vault.
+`↑: up, ↔: same, ↓: down, →: next, ←: prev`
 
-`↑: Parent, →: Sibling, ↓: Child`
-
-Once you've added in your fields, click the red "Save" button to lock it in.
+![](https://i.imgur.com/UapHnhF.png)
 
 If you then click "Show Hierarchies", you should see a notice pop up showing that hierarchy:
 
-![](https://i.imgur.com/6RQ1QJs.png)
+![](https://i.imgur.com/qxyUQ35.png)
 
 You can add more hierarchies in the same way.
 

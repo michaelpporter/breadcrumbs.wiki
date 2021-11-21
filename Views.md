@@ -31,6 +31,10 @@ Both show the same information.
 
 If you have more than one [[hierarchy|Hierarchies]] in your settings, the list/matrix view will show each of them separately
 
+## Next/Previous View
+
+This view shows a list of the next and previous notes, from the current note's perspective (3).
+
 ## Stats View
 
 This view will open automatically on the right side leaf, with an "Info" icon.

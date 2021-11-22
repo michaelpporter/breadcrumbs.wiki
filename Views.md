@@ -90,9 +90,9 @@ If you chose the Parent relation, for example, should the visualisation fill in 
 
 Show nodes with no incoming or outgoing links (called orphans in Obsidian graph view)
 
-## Duck View
+## Ducks View
 
-The Duck view shows you notes that don't have any Breadcrumbs 🦆
+The Ducks view shows you notes that don't have any Breadcrumbs 🦆
 
 (This view does not open by default, you have to manually open it using the cmd `Open Ducks View`
 
@@ -102,4 +102,4 @@ You can use the Filter to enter a Regular Expression.
 
 If `Include` is checked, you will only see items that match the regex.
 
-If it is not checked, you will only see items that _don't_ match the regex
+If it is _not_ checked, you will only see items that _don't_ match the regex

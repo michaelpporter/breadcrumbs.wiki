@@ -38,15 +38,18 @@ and so on...
 Breadcrumbs only considers list items, so you can have any other content in the note, as long as Obsidian can tell what the parent of each item is.
 
 So this is allowed:
+
 ```md
 ---
 parent: [[A]]
 ---
 
 - [[1]]
+
   - [[1.1]]
 
   - [[1.2]]
+
     - [[1.2.1]]
 
   - [[1.3]]
@@ -55,6 +58,7 @@ parent: [[A]]
 ## Specifying Different Up Fields
 
 You can tell Breadcrumbs to override the default up field name, by putting the field name you want before the note:
+
 ```md
 - [[1]]
   - parent [[1.1]]
@@ -63,6 +67,7 @@ You can tell Breadcrumbs to override the default up field name, by putting the f
 ```
 
 Will mean:
+
 - `1.1 -parent-> 1`
 - `1.2 -up-> 1`
 - `1.3 -top-> 1`

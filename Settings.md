@@ -42,6 +42,8 @@ You can also manually specify a different up field name to use by putting that f
 
 The file path of a csv files with breadcrumbs information.
 
+Read more about this feature [here](https://github.com/SkepticMystic/breadcrumbs/wiki/CSV-Breadcrumbs)
+
 ### Refresh Index on Note Change
 
 Refresh the Breadcrumbs index data everytime you change notes. This is how Breadcrumbs used to work, making it responsive to changes immediately after changing notes. However, this can be very slow on large vaults, so it is off by default.
@@ -103,13 +105,14 @@ If you choose `order` as the field to use, then you can start adding orders to y
 
 order:: 5
 ```
+
 ```md
 # Note B
 
 order:: 1
 ```
 
-So even if `A` usually appears before `B` in the matrix view, it 
+So even if `A` usually appears before `B` in the matrix view, it will now appear _after_ `B`, because `B` has an order of 1 (manual order is sorted ascendingly).
 
 ### Filter Implied Siblings
 

@@ -19,7 +19,7 @@ Read more about hierarchies [here](https://github.com/SkepticMystic/breadcrumbs/
 
 ## Hierarchy Notes
 
-Read about Hierarchy Notes [here](https://github.com/SkepticMystic/breadcrumbs/wiki/Hierarchy-Notes)
+Read about [Hierarchy Notes](https://github.com/SkepticMystic/breadcrumbs/wiki/Alternative-Hierarchies#Hierarchy-Notes)
 
 ### Hierarchy Note Names
 
@@ -42,7 +42,7 @@ You can also manually specify a different up field name to use by putting that f
 
 The file path of a csv files with breadcrumbs information.
 
-Read more about this feature [here](https://github.com/SkepticMystic/breadcrumbs/wiki/CSV-Breadcrumbs)
+Read more about this feature [here](https://github.com/SkepticMystic/breadcrumbs/wiki/Alternative-Hierarchies#CSV-Breadcrumbs)
 
 ### Refresh Index on Note Change
 

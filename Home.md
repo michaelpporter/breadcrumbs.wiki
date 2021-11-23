@@ -1,3 +1,7 @@
+---
+BC-folder-note: true
+BC-folder-note-up: parent
+---
 Welcome to the Breadcrumbs wiki! Here you can find more detailed explanations of the various functions of Breadcrumbs.
 
 The Breadcrumbs plugin gives you a way to visualise a custom-built hierarchy in your Obsidian vault.

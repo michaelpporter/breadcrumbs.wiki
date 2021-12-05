@@ -2,25 +2,40 @@
 
 Breadcrumbs gives you a few ways to build your hierarchy without having to manually specify each individual link in your notes.
 
-## Folder Indexes
+## Folder Notes
 
 This feature lets you add to your hierarchy using your existing folder structure.
 
-Go to a note you want to act as the index, and add `BC-folder-note: true` to it's metadata. This will take all _other_ notes in that folder, and have them point upwards to that folder note.
-
-By default, it will use the first `up` field name it can find. But you can also specify which up field name to use by adding `BC-folder-note-up: fieldName` to the folder note's metadata.
+Go to a note you want to act as the index, and add `BC-folder-note: fieldName` to it's metadata. This will add an edge from the folder-note to all other notes in that folder, using the `fieldName` specified.
 
 ![](https://imgur.com/DvcBoRy.gif)
 
-## Tag Indexes
+## Tag Notes
 
-Similarly to [Folder Indexes](Alternative%20Hierarchies.md#folder-indexes), you can use your existing _tag_ structure to set up hierarchies.
+Similarly to [Folder Notes](Alternative%20Hierarchies.md#folder-notes), you can use your existing _tag_ structure to set up hierarchies.
 
 Choose the note you'd like to act as the index, and add `BC-tag-note: #Tag` to the note's metadata. This will take all _other_ notes with that tag, and have them point upwards to that tag note.
 
 By default, it will use the first `up` field name it can find. But you can also specify which up field name to use by adding `BC-tag-note-up: fieldName` to the folder note's metadata.
 
 ![](https://imgur.com/eONpeWH.gif)
+
+## Link Notes
+
+A link-note is declared using `BC-link-note: fieldName`.
+
+A link-note takes all the links leaving it, and adds them to the hierarchy using the `fieldName` specified
+
+![](https://imgur.com/Z4yAKbh.gif)
+
+## Traverse Note
+
+A traverse-note is declared using `BC-traverse-note: fieldName`.
+
+A traverse-note does the same thing as a [Link Note](Alternative%20Hierarchies.md#link-notes), but it keeps going.
+It adds the links of the current note to the graph using `fieldName`, but it also adds the links leaving those notes, and the links leaving _those_ notes, until the notes have no links leaving them.
+
+![](https://imgur.com/dBy92HF.gif)
 
 ## Hierarchy Notes
 
@@ -98,6 +113,30 @@ Will mean:
 - `1.2 -up-> 1`
 - `1.3 -top-> 1`
 
+### Hierarchy Note Adjustor
+
+Run the command `Adjust Hierarchy Notes` to open this feature.
+
+If you have more than one HN, you will first need to choose which one to adjust
+
+![](https://i.imgur.com/gdNmvoy.png)
+
+After choosing one, you will see a new modal showing each line of the chosen HN
+
+![](https://i.imgur.com/gl0rDqY.png)
+
+There are a few different functions you can use here:
+
+1. `Enter` to jump to that line in the chosen HN.
+2. `Delete` to delete that line in the chosen HN.
+3. `Shift + ↑/→/↓` to open the HN Adjuster
+
+If you ran any of the commands in `3`, you'll see a new modal where you can add a parent/sibling/child to the chosen line in the chosen HN
+
+![](https://i.imgur.com/AznqViP.png)
+
+Even if you chose `↑` at first, you can still change it to `↓` or `→`.
+Press `Submit` to add the new item to the chosen HN.
 
 ## CSV Breadcrumbs
 

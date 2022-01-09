@@ -103,3 +103,11 @@ You can use the Filter to enter a Regular Expression.
 If `Include` is checked, you will only see items that match the regex.
 
 If it is _not_ checked, you will only see items that _don't_ match the regex
+
+## Down View
+
+The Down View shows the results of [Create Local Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create-Index#local-index) for the currently active note.
+
+![](https://imgur.com/ZEJyEQ4.png)
+
+Click the Flame icon to freeze the view on the current note. While the view is frozen, it won't update when you switch notes. Click the Snowflake icon to unfreeze it.

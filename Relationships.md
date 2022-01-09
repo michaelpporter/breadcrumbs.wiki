@@ -27,3 +27,19 @@ We can say `A` is above `B` (↑).
 `G` is the next note from `H` (→)
 
 Or, `I` is the previous of `J` (←)
+
+## Implied Relationships
+
+So, we can manually create hierarchies in the vault using the 5 relationship types. These are called _real_ relationships, those that you explicitly type out in a note.
+
+But there is a second kind of relationship, _implied_ relationships.
+An implied relation is just the reverse of a real relation.
+
+For example, if `A` is the parent of `B`, then it is _implied_ that `B` is the **child** of `A`.
+Every real relation implies the opposite relation.
+
+Here is an image showing all possible relations, and their implied inverses:
+
+![](https://imgur.com/RJOUQQV.jpg)
+
+All real relations are in black, and the implied relations are starred `*` and in colour

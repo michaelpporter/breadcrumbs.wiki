@@ -37,6 +37,12 @@ It adds the links of the current note to the graph using `fieldName`, but it als
 
 ![](https://imgur.com/dBy92HF.gif)
 
+## Regex Notes
+
+A regex note is declared using `BC-regex-note: /regex/flags`.
+
+Any note name in your entire vault that matches the regex will be added to the Breadcrumbs graph using the field provided in `BC-regex-note-field: field`, or the default field 
+
 ## Hierarchy Notes
 
 A Hierarchy Note is a separate note with an outline. This serves as a way to create a Breadcrumbs structure without having to add metadata to every note.

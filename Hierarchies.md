@@ -8,7 +8,6 @@ You will see something like this:
 
 ![](https://i.imgur.com/7B0poIi.png)
 
-
 Click the `+` button to add a new, empty hierarchy:
 
 In it, you can add in the field names you use to denote each [[direction|Relationships-Basics#directions]] in your vault. Open the dropdown to show the input boxes for each direction:

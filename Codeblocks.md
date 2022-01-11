@@ -37,6 +37,12 @@ Use `title: false` to not show the title.
 
 ![](https://imgur.com/6597yiR.png)
 
+### `fields`
+
+Use `fields: parent, upper` to limit which fields get shown in the tree.
+
+**This feature has not been implemented yet, but this is the intended syntax**.
+
 ### `depth`
 
 Use `depth: <number>-<number>` to limit the depth of the tree.
@@ -45,7 +51,7 @@ Leave this line out to show the max depth.
 
 ![](https://imgur.com/gZgATS2.png)
 
-Use `depth: 1` or `depth: 1-` to show all notes with _atleast_ a depth of `1` (minimum is `0`).
+Use `depth: 2` or `depth: 2-` to show all notes with _atleast_ a depth of `2` (minimum is `1`).
 
 Use `depth: -2` to show all notes with a depth of _at most_ `2`.
 

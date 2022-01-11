@@ -23,7 +23,7 @@ For now, the only type to use is a `tree`. This shows the same information as [C
 
 ### `dir`
 
-Use `dir: <direction>` to specify the direction of the tree.
+Use `dir: <direction>` to specify which of the 5 directions the tree should show.
 
 - `up`: Shows the parent of the current note.
 - `down`: Shows the children of the current note.

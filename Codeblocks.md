@@ -63,6 +63,13 @@ Use `flat: true` to flatten the results:
 
 ![](https://imgur.com/wFJ67VX.png)
 
+
+### `from`
+
+Use any of the following [Dataview Source fields](https://blacksmithgu.github.io/obsidian-dataview/query/sources/) to narrow down the results.
+
+Each note in the Breadcrumbs results will be checked to see it meets the criteria of the `from` query, and will be excluded, if not.
+
 ### `content`
 
 `content: open` or `content: closed` will load all the content from each note in the results. `open` will open the dropdowns, and `closed` will not.

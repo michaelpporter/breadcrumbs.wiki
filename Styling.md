@@ -28,6 +28,18 @@ Using this snippet will make the markers in the [Matrix View](https://github.com
 
 This snippet will hide the numbering on items in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view):
 
+```css
 .BC-Matrix ol > li::marker {
     content: ""
 }
+```
+
+### Style the Active Note in the Matrix View
+
+If you have the setting `Treat Current Note as Implied Sibling` enabled, the current note will _always_ appear in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view). Use this snippet to style it differently:
+
+```css
+.BC-active-note div {
+    color: var(--text-normal);
+}
+```

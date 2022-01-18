@@ -13,3 +13,21 @@ If you have the [Trail View](https://github.com/SkepticMystic/breadcrumbs/wiki/V
     display: none;
 }
 ```
+
+### Change Numbered List Items in Matrix View to Bullets
+
+Using this snippet will make the markers in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view) into bullets instead:
+
+```css
+.BC-Matrix ol > li::marker {
+    content: "-"
+}
+```
+
+### Hide Numbered List Items in Matrix View Entirely
+
+This snippet will hide the numbering on items in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view):
+
+.BC-Matrix ol > li::marker {
+    content: ""
+}

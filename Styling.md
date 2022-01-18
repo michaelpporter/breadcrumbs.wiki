@@ -1,0 +1,15 @@
+This page lists different CSS snippets you can use to customise the look and feel of Breadcrumbs in your vault.
+
+If you have some snippets you'd like to contribute, please feel free to clone this wiki and make a PR, or reach out to me over Github/Discord :)
+
+## Snippets
+
+### Hide All/Shortest Button in Trail View
+
+If you have the [Trail View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#trailgrid-view) showing, you can use this snippet to hide the `All/Shortest` button if you never intend to use it:
+
+```css
+.BC-trail button.button-div {
+    display: none;
+}
+```

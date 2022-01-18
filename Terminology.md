@@ -16,7 +16,7 @@ Breadcrumbs uses 5 different directions to create structure in your vault. These
 
 ### Fields
 
-A field is a metadata field you use to indicate a Breadcrumbs relationship. Every field must be associated with one (and only one) [[Terminology#direction|direction]].
+A field is a metadata field you use to indicate a Breadcrumbs relationship. Every field must be associated with one (and only one) [direction](https://github.com/SkepticMystic/breadcrumbs/wiki/Terminology#direction).
 
 For example, `parent` is a field in the `up` direction. `Sibling` is a field in the `same` direction.
 

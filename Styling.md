@@ -32,6 +32,20 @@ This snippet will hide the numbering on items in the [Matrix View](https://githu
 .BC-Matrix ol > li::marker {
     content: ""
 }
+
+.view-content .BC-Matrix .BC-Matrix-square ol {
+    padding-left: 0;
+}
+```
+
+### Remove all Buttons in the Matrix View
+
+If you don't use any of the buttons in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view), use this snippet to hide them:
+
+```css
+.workspace-leaf-content[data-type="BC-matrix"] .view-content button {
+    display: none;
+}
 ```
 
 ### Style the Active Note in the Matrix View
@@ -41,5 +55,14 @@ If you have the setting `Treat Current Note as Implied Sibling` enabled, the cur
 ```css
 .BC-active-note div {
     color: var(--text-normal);
+}
+```
+
+### Align the Items in the Matrix View to the Left
+
+```css
+.BC-Matrix-square {
+    text-align: left;
+    border: 0;
 }
 ```

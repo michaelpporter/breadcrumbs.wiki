@@ -17,9 +17,13 @@ Basically, we need to tell the codeblock what to show, and what options to use.
 
 ### `type`
 
-For now, the only type to use is a `tree`. This shows the same information as [Create Local Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create-Index#local-index) or the [Down View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#down-view), but in the current note.
+There are two visualization types. The first is `tree`. This shows the same information as [Create Local Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create-Index#local-index) or the [Down View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#down-view), but in the current note.
 
 ![](https://imgur.com/9NLedZ1.png)
+
+The second visualization type is `juggl`, which will use the [Juggl plugin](https://github.com/HEmile/juggl) to visualize the Breadcrumbs graph. You can use the same options here, in addition to Juggl-specific options listed [here](https://juggl.io/Features/Breadcrumbs+code+blocks).
+
+![](https://i.imgur.com/YwlXp4n.png)
 
 ### `dir`
 

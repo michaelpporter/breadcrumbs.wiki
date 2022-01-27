@@ -42,7 +42,9 @@ If you have the [Juggl plugin](https://github.com/HEmile/juggl) installed, the J
 
 ![](https://i.imgur.com/0Imhrgu.png)
 
-The up and down arrows allow you to choose between the up and down graphs. You can style the graph using [all Juggls styling features](https://juggl.io/Features/Styling/Styling). 
+The up and down arrows allow you to choose between the up and down graphs. The minus and plus signs allow you to filter the depth that the graph will display.
+
+You can style the graph using [all Juggls styling features](https://juggl.io/Features/Styling/Styling). 
 One particular option that might be useful is to remove the edge labels. This can be done by going to the Juggl settings, clicking on "Open graph.css in default editor", and then adding
 ```css 
 edge {

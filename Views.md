@@ -36,7 +36,7 @@ If you have more than one [[hierarchy|Hierarchies]] in your settings, the list/m
 This view shows a list of the next and previous notes, from the current note's perspective (3).
 
 ## Juggl View
-![](https://i.imgur.com/PLBOxJp.png) 
+![](https://i.imgur.com/roOYVhl.png) 
 
 If you have the [Juggl plugin](https://github.com/HEmile/juggl) installed, the Juggl view will provide an alternative to the Trail and Grid views. You can enable it in the settings under Views -> Trail/Grid/Juggl -> Views to show (activate the third option). 
 

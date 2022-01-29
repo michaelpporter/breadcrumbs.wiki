@@ -19,8 +19,8 @@ If you have the [Trail View](https://github.com/SkepticMystic/breadcrumbs/wiki/V
 Using this snippet will make the markers in the [Matrix View](https://github.com/SkepticMystic/breadcrumbs/wiki/Views#listmatrix-view) into bullets instead:
 
 ```css
-.BC-Matrix ol > li::marker {
-    content: "-"
+.BC-Matrix li {
+    list-style: disc
 }
 ```
 

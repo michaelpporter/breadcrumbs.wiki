@@ -45,6 +45,29 @@ Any note name in your entire vault that matches the regex will be added to the B
 
 ![](https://imgur.com/qaqFUU8.png)
 
+## Dataview Notes
+
+A _Dataview Note_ allows you to run any valid [Dataview `from` query](https://blacksmithgu.github.io/obsidian-dataview/query/sources/), and add Breadcrumbs to all notes that match the query.
+
+The query must be wrapped in quotes, and folder names must be wrapped in **double** quotes.
+Therefore, to avoid confusing Yaml, you need to wrap the entire query in single quotes, so that folders can be wrapped in double quotes.
+
+The query is passed directly into the Dataview API, so you can troubleshoot it by running `app.plugins.plugins.dataview.api.pages(query: string)` in the Obsidian console
+
+![](https://cdn.discordapp.com/attachments/929513881041248266/936973322980302848/unknown.png)
+
+## Date Notes
+
+Enable _Date Notes_ under `Settings > Alternative Hierarchies > Date Notes`. You also need to provide the format of your daily note names in **Luxon** format (which is different to Moment's syntax). Be sure to checkout [the docs](https://moment.github.io/luxon/#/formatting?id=table-of-tokens) to find the right syntax.
+
+Once enabled, Breadcrumbs will try to link all your daily notes together using the field provided (`next`, by default).
+
+This means you don't have to manually add any Breadcrumbs to your daily notes for them to be linked together.
+
+**Limitations**: Currently, _any_ note with a date in the name will be considered a daily note. I'll try find a way around this.
+
+![](https://cdn.discordapp.com/attachments/929513881041248266/936995669619654676/unknown.png)
+
 ## Hierarchy Notes
 
 A Hierarchy Note is a separate note with an outline. This serves as a way to create a Breadcrumbs structure without having to add metadata to every note.

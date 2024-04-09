@@ -1,16 +1,14 @@
-## Views
-
 Once you've built the graph, you can view it in various ways.
 
-### Page View
+## Page View
 
 The Page View appears at the top of the current note. It shows _multiple_ subviews: Trail View, and Previous/Next View.
 
-#### Trail View
+### Trail View
 
 The Trail View shows all paths going _up_ from the current note.
 
-##### Trail View Settings
+#### Trail View Settings
 
 - **Enable**: Show/hide the Trail View at the top of your notes.
 - **Format**: Show the results in a Path/Grid format (the underlying data is still the same).
@@ -19,36 +17,36 @@ The Trail View shows all paths going _up_ from the current note.
 - **Show Controls**: Show/hide a set of controls on top of the Trail View to change the above options.
 - **No Path Message**: The message to show when there are no paths to show. Leave blank to show nothing.
 
-#### Previous/Next View
+### Previous/Next View
 
 The Previous/Next View shows the immediate `previous` and `next` neighbours of the current note.
 
-##### Previous/Next View Settings
+#### Previous/Next View Settings
 
 - **Enable**: Show/hide the Previous/Next View at the top of your notes.
 
-#### Page View Settings
+### Page View Settings
 
 Settings common to the Page View as a whole:
 
 - **Sticky**: Keep the Page View visible as you scroll down a note.
 - **Readable Line Width**: Keep the Page View's width inline with the width of a note.
 
-### Matrix View
+## Matrix View
 
 The Matrix View shows up on the side of the editor, and shows the immediate neighbours of the current note (in all 5 directions).
 
 On the right side of each link, you'll see either `(x)` or `(i)`, indicating if that edge is _explicit_ or _implied_. However over the icon to see the _source_ of real edges, and the _kind_ of implied edges (as well as the _round_ they were added in).
 
-### Tree View
+## Tree View
 
 The Tree View shows up on the side of the editor, and shows all path going in a _chosen direction_ from the current note. It is similar to the [Trail View](#trail-view), but you can choose which direction to traverse.
 
-#### Tree View Settings
+### Tree View Settings
 
 - **Default Direction**: Choose the default direction to traverse in the Tree View.
 
-### Codeblocks
+## Codeblocks
 
 Breadcrumbs adds a new codeblock language, `breadcrumbs`. Currently, this can be used to render a tree of all paths in a given direction from the current note (similar to the [Tree View](#tree-view)), or a [mermaid](https://mermaid.js.org) graph of the same data. The basic syntax is:
 
@@ -61,35 +59,35 @@ sort: basename desc
 
 The above example would render a markdown list of all paths going _down_ from the current note, up to a depth of 3, sorted by the basename of the notes, in descending order.
 
-#### Fields
+### Fields
 
 The following fields can be added to the codeblock to customise the output. Optional fields are marked with a `?`, and their default values are shown in `(parentheses)`.
 
-##### `type`
+#### `type`
 
 Type: `type?: (tree) | mermaid`
 
 How to visualise the results.
 
-##### `dir`
+#### `dir`
 
 Type: `dir?: up | (down) | same | prev | next`
 
 Filter edges by a given direction
 
-##### `fields`
+#### `fields`
 
 Type: `fields?: string`
 
 Filter edges by a list of fields (comma-separated)
 
-##### `title`
+#### `title`
 
 Type: `title?: string`
 
 Add a title above the codeblock
 
-##### `depth`
+#### `depth`
 
 Type: `depth?: <number>-<number>`
 
@@ -101,19 +99,19 @@ Filter edges by a depth range. For example:
 
 By default, all depths are shown.
 
-##### `flat`
+#### `flat`
 
 Type: `flat?: true | (false)`
 
 Flatten the nested results into a flat list.
 
-##### `dataview-from`
+#### `dataview-from`
 
 Type: `dataview-from?: string`
 
 Filter edges by a [Dataview](http://blacksmithgu.github.io/obsidian-dataview/) query.
 
-##### `sort`
+#### `sort`
 
 Type: `sort?: <field> (asc) | desc`
 
@@ -130,7 +128,7 @@ There are more complex sort fields as well:
 - `neighbour-field:<field>` sort by the _path_ of the first neighbour of the note in the given `<field>`.
   - Useful for sorting by the `next` neighbour.
 
-##### `show-attributes`
+#### `show-attributes`
 
 Type: `show-attributes?: string[]`
 
@@ -144,13 +142,13 @@ Show specific attributes about each item in the tree/mermaid-chart. Give a comma
 - `implied_kind`: The kind of [implied relation](#implied-relationships) the edge is.
 - `round`: The round the implied edge was added in.
 
-##### `mermaid-direction`
+#### `mermaid-direction`
 
 Type: `mermaid-direction?: LR | RL | TB | BT`
 
 The direction of the mermaid graph (if `type: mermaid`). If you don't give a value, Breadcrumbs will choose one based on the `dir` field.
 
-##### `mermaid-renderer`
+#### `mermaid-renderer`
 
 Type: `mermaid-renderer?: (dagre) | elk`
 
@@ -159,7 +157,7 @@ The renderer to use for the mermaid graph.
 - `dagre` is the default renderer, and is more stable.
 - `elk` is more experimental, but can handle larger graphs.
 
-### View Settings
+## View Settings
 
 Settings common to **all** Views:
 

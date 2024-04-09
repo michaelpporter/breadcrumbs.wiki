@@ -1,3 +1,5 @@
+<!-- TODO: Actually update -->
+
 This page lists different CSS snippets you can use to customise the look and feel of Breadcrumbs in your vault.
 
 If you have some snippets you'd like to contribute, please feel free to clone this wiki and make a PR, or reach out to me over Github/Discord :)
@@ -10,7 +12,7 @@ If you have the [Trail View](https://github.com/SkepticMystic/breadcrumbs/wiki/V
 
 ```css
 .BC-trail button.button-div {
-    display: none;
+  display: none;
 }
 ```
 
@@ -20,7 +22,7 @@ Using this snippet will make the markers in the [Matrix View](https://github.com
 
 ```css
 .BC-Matrix li {
-    list-style: disc
+  list-style: disc;
 }
 ```
 
@@ -30,11 +32,11 @@ This snippet will hide the numbering on items in the [Matrix View](https://githu
 
 ```css
 .BC-Matrix ol > li::marker {
-    content: ""
+  content: "";
 }
 
 .view-content .BC-Matrix .BC-Matrix-square ol {
-    padding-left: 0;
+  padding-left: 0;
 }
 ```
 
@@ -44,7 +46,7 @@ If you don't use any of the buttons in the [Matrix View](https://github.com/Skep
 
 ```css
 .workspace-leaf-content[data-type="BC-matrix"] .view-content button {
-    display: none;
+  display: none;
 }
 ```
 
@@ -54,7 +56,7 @@ If you have the setting `Treat Current Note as Implied Sibling` enabled, the cur
 
 ```css
 .BC-active-note div {
-    color: var(--text-normal);
+  color: var(--text-normal);
 }
 ```
 
@@ -62,7 +64,7 @@ If you have the setting `Treat Current Note as Implied Sibling` enabled, the cur
 
 ```css
 .BC-Matrix-square {
-    text-align: left;
-    border: 0;
+  text-align: left;
+  border: 0;
 }
 ```

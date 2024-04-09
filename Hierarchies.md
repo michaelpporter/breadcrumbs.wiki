@@ -1,25 +1,14 @@
-Breadcrumbs supports multiple, separate hierarchies.
+The starting point of Breadcrumbs is the hierarchy system, which determine the _directed fields_ you'll use to structure your notes. You can have as many hierarchies as you like, and they'll all run separately from each other. A basic hierarchy could be:
 
-This means that you can have more than one structure in your vault, distinct from the others.
-Each structure by itself, follows the rules laid out in [[Relationships Basics]].
+```
+up: parent
+down: child
+same: sibling
+prev: before
+next: after
+```
 
-To create your hierarchies, go to the [[settings]] tab, and open the first dropdown called "Hierarchies.
-You will see something like this:
+On the left are the unchangeable directions, and on the right are the fields you'll use to structure your notes. You can change the fields to whatever you like, but the directions are fixed.
+Using these _fields_, you can now start adding edges to your Breadcrumbs graph. For example the `[[Father]]` note could have a `child` field pointing to `[[Me]]`, and `[[Me]]` could have a `parent` field pointing to `[[Mother]]`.
 
-![](https://i.imgur.com/7B0poIi.png)
-
-Click the `+` button to add a new, empty hierarchy:
-
-In it, you can add in the field names you use to denote each [[direction|Relationships-Basics#directions]] in your vault. Open the dropdown to show the input boxes for each direction:
-
-`↑: up, ↔: same, ↓: down, →: next, ←: prev`
-
-![](https://i.imgur.com/UapHnhF.png)
-
-If you then click "Show Hierarchies", you should see a notice pop up showing that hierarchy:
-
-![](https://i.imgur.com/qxyUQ35.png)
-
-You can add more hierarchies in the same way.
-
-Press "Reset Hierarchies" to empty the list (this will mean you have to enter everything again).
+[![](https://mermaid.ink/img/pako:eNoljjEOgzAMRa8SeQIJhtItQ6eqU1naNYuVmBKVJMhNVFWIu9eApy-_Z-svYJMj0DBM6WtH5KzuDxOVzKm6YR6Ja9W2yo5-chIuqqt6qg-j28iMTDHv6Fz1ab-ABgJxQO_k87LJBgQEMqAlOuS3ARNX8bDk9PxFCzpzoQbK7DDT1eOLMYAecPrIlpzPifuj6t54_QNKMzn8?type=png)](https://mermaid.live/edit#pako:eNoljjEOgzAMRa8SeQIJhtItQ6eqU1naNYuVmBKVJMhNVFWIu9eApy-_Z-svYJMj0DBM6WtH5KzuDxOVzKm6YR6Ja9W2yo5-chIuqqt6qg-j28iMTDHv6Fz1ab-ABgJxQO_k87LJBgQEMqAlOuS3ARNX8bDk9PxFCzpzoQbK7DDT1eOLMYAecPrIlpzPifuj6t54_QNKMzn8)

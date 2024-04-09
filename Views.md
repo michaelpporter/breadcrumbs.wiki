@@ -1,132 +1,166 @@
-The main views you'll use are the Trail view at the top of a note (1 & 2), the Next/Previous View (3), and the Matrix view on the side of a note (4).
+## Views
 
-![](https://i.imgur.com/CbBBPVk.png)
+Once you've built the graph, you can view it in various ways.
 
-Each view has alternative visualisations.
+### Page View
 
-## Trail/Grid View
+The Page View appears at the top of the current note. It shows _multiple_ subviews: Trail View, and Previous/Next View.
 
-The trail view shows all the paths going up the `parent` tree.
-There are two visualisations of these paths, the Path view (1), and the Grid view (2)
+#### Trail View
 
-![](https://i.imgur.com/FbMLEys.png)
+The Trail View shows all paths going _up_ from the current note.
 
-You can show one or the other, both, or neither. You can change this in [[settings]]
+##### Trail View Settings
 
-## List/Matrix View
+- **Enable**: Show/hide the Trail View at the top of your notes.
+- **Format**: Show the results in a Path/Grid format (the underlying data is still the same).
+- **Path Selection**: Show all paths, or only the shortest/longest path.
+- **Depth**: A maximum _depth_ of the paths. If the paths go longer than the max depth, slice them off.
+- **Show Controls**: Show/hide a set of controls on top of the Trail View to change the above options.
+- **No Path Message**: The message to show when there are no paths to show. Leave blank to show nothing.
 
-The second view, as seen in the right side of the top image, shows the immediate neighbours of the current note.
+#### Previous/Next View
 
-You can switch between a Matrix view:
+The Previous/Next View shows the immediate `previous` and `next` neighbours of the current note.
 
-![](https://i.imgur.com/5GGJDeK.png)
+##### Previous/Next View Settings
 
-And a List view:
+- **Enable**: Show/hide the Previous/Next View at the top of your notes.
 
-![](https://i.imgur.com/idEOx7n.png)
+#### Page View Settings
 
-Both show the same information.
+Settings common to the Page View as a whole:
 
-### Multiple Hierarchies
+- **Sticky**: Keep the Page View visible as you scroll down a note.
+- **Readable Line Width**: Keep the Page View's width inline with the width of a note.
 
-If you have more than one [[hierarchy|Hierarchies]] in your settings, the list/matrix view will show each of them separately
+### Matrix View
 
-## Next/Previous View
+The Matrix View shows up on the side of the editor, and shows the immediate neighbours of the current note (in all 5 directions).
 
-This view shows a list of the next and previous notes, from the current note's perspective (3).
+On the right side of each link, you'll see either `(x)` or `(i)`, indicating if that edge is _explicit_ or _implied_. However over the icon to see the _source_ of real edges, and the _kind_ of implied edges (as well as the _round_ they were added in).
 
-## Juggl View
-![](https://i.imgur.com/roOYVhl.png) 
+### Tree View
 
-If you have the [Juggl plugin](https://github.com/HEmile/juggl) installed, the Juggl view will provide an alternative to the Trail and Grid views. You can enable it in the settings under Views -> Trail/Grid/Juggl -> Views to show (activate the third option). 
+The Tree View shows up on the side of the editor, and shows all path going in a _chosen direction_ from the current note. It is similar to the [Trail View](#trail-view), but you can choose which direction to traverse.
 
-![](https://i.imgur.com/0Imhrgu.png)
+#### Tree View Settings
 
-The up and down arrows allow you to choose between the up and down graphs. The minus and plus signs allow you to filter the depth that the graph will display.
+- **Default Direction**: Choose the default direction to traverse in the Tree View.
 
-You can style the graph using [all Juggls styling features](https://juggl.io/Features/Styling/Styling). 
-One particular option that might be useful is to remove the edge labels. This can be done by going to the Juggl settings, clicking on "Open graph.css in default editor", and then adding
-```css 
-edge {
-    label: ;
-}
+### Codeblocks
+
+Breadcrumbs adds a new codeblock language, `breadcrumbs`. Currently, this can be used to render a tree of all paths in a given direction from the current note (similar to the [Tree View](#tree-view)), or a [mermaid](https://mermaid.js.org) graph of the same data. The basic syntax is:
+
+```yaml
+type: tree
+dir: down
+depth: 0-3
+sort: basename desc
 ```
 
-## Stats View
+The above example would render a markdown list of all paths going _down_ from the current note, up to a depth of 3, sorted by the basename of the notes, in descending order.
 
-This view will open automatically on the right side leaf, with an "Info" icon.
+#### Fields
 
-It shows various statistics about the different hierarchies used in your vault.
+The following fields can be added to the codeblock to customise the output. Optional fields are marked with a `?`, and their default values are shown in `(parentheses)`.
 
-![](https://i.imgur.com/Nms0Eqn.png)
+##### `type`
 
-### Hovering over the cells
+Type: `type?: (tree) | mermaid`
 
-If you hover your mouse over all of the numbers, you can see a list of the nodes/edges in that hierarchy, in that specific direction.
+How to visualise the results.
 
-![](https://i.imgur.com/8YHlVvj.png)
+##### `dir`
 
-If you click on that cell, it will copy the list to your clipboard
+Type: `dir?: up | (down) | same | prev | next`
 
-## Visualisation View
+Filter edges by a given direction
 
-This view can be opened by clicking the Dice icon on the left ribbon labelled "Breadcrumbs Visualisation".
+##### `fields`
 
-It will open a modal with various settings at the top, and a space below for the visualisation.
+Type: `fields?: string`
 
-If you want more options than given in the Visualisation view, it is recommended to use the [Juggl plugin](https://juggl.io/Juggl) which will also [render all edges in your Breadcrumbs graph](https://juggl.io/Features/Breadcrumbs+integration).
+Filter edges by a list of fields (comma-separated)
 
-### Settings
+##### `title`
 
-The settings available for the view are as follows:
+Type: `title?: string`
 
-1. Type
-2. Relation
-3. Close Implied
-4. No Unlinked
+Add a title above the codeblock
 
-#### Type
+##### `depth`
 
-Choose the visualisation to show. Find a list of visualisations below the settings heading.
+Type: `depth?: <number>-<number>`
 
-#### Relation
+Filter edges by a depth range. For example:
 
-Which relationship should be displayed?
+- `1-3` would show all paths between 1 and 3 levels deep.
+- `3-` would show all paths 3 levels deep and deeper.
+- `-3` would show all paths 3 levels deep and shallower.
 
-1. Parent
-2. Sibling
-3. Child
+By default, all depths are shown.
 
-If you have multiple [[hierarchies|Hierarchies]], each of the ↑, →, and ↓ relations will be merged into one for the visualisation view.
-So if you have two hierarchies `↑: up →: ↓: down` and `↑: parent →: ↓: child`, then `up` and `parent` will be merged into one, and `down` and `child` will be merged into one.
+##### `flat`
 
-#### Close Implied
+Type: `flat?: true | (false)`
 
-Should the visualisation show the [[implied relation|Relationships Implied]]?
-If you chose the Parent relation, for example, should the visualisation fill in all implied parents, or only show real parents?
+Flatten the nested results into a flat list.
 
-#### No Unlinked
+##### `dataview-from`
 
-Show nodes with no incoming or outgoing links (called orphans in Obsidian graph view)
+Type: `dataview-from?: string`
 
-## Ducks View
+Filter edges by a [Dataview](http://blacksmithgu.github.io/obsidian-dataview/) query.
 
-The Ducks view shows you notes that don't have any Breadcrumbs 🦆
+##### `sort`
 
-(This view does not open by default, you have to manually open it using the cmd `Open Ducks View`
+Type: `sort?: <field> (asc) | desc`
 
-![](https://i.imgur.com/j1xrnDA.png)
+Used to sort the results. The available fields are:
 
-You can use the Filter to enter a Regular Expression.
+- `basename` sorts by the basename of the note.
+- `path` sorts by the full path of the note.
+- `field` sorts by the field value of the note.
+- `explicit` sorts by the explicitness of the edge.
+  - Uses `source` as a tiebreaker for explicit edges, and `implied_kind` for implied edges.
 
-If `Include` is checked, you will only see items that match the regex.
+There are more complex sort fields as well:
 
-If it is _not_ checked, you will only see items that _don't_ match the regex
+- `neighbour-field:<field>` sort by the _path_ of the first neighbour of the note in the given `<field>`.
+  - Useful for sorting by the `next` neighbour.
 
-## Down View
+##### `show-attributes`
 
-The Down View shows the results of [Create Local Index](https://github.com/SkepticMystic/breadcrumbs/wiki/Create-Index#local-index) for the currently active note.
+Type: `show-attributes?: string[]`
 
-![](https://imgur.com/ZEJyEQ4.png)
+Show specific attributes about each item in the tree/mermaid-chart. Give a comma-separated list of values. Options include:
 
-Click the Flame icon to freeze the view on the current note. While the view is frozen, it won't update when you switch notes. Click the Snowflake icon to unfreeze it.
+- `hierarchy_i`: Which hierarchy the edge is from.
+- `dir`: The direction of the edge.
+- `field`: The field of the edge.
+- `explicit`: Whether the edge is explicit or implied.
+- `source`: The [source](#explicit-edge-sources) of the edge.
+- `implied_kind`: The kind of [implied relation](#implied-relationships) the edge is.
+- `round`: The round the implied edge was added in.
+
+##### `mermaid-direction`
+
+Type: `mermaid-direction?: LR | RL | TB | BT`
+
+The direction of the mermaid graph (if `type: mermaid`). If you don't give a value, Breadcrumbs will choose one based on the `dir` field.
+
+##### `mermaid-renderer`
+
+Type: `mermaid-renderer?: (dagre) | elk`
+
+The renderer to use for the mermaid graph.
+
+- `dagre` is the default renderer, and is more stable.
+- `elk` is more experimental, but can handle larger graphs.
+
+### View Settings
+
+Settings common to **all** Views:
+
+- **Note Display Options**: Decide how to present a note path. Toggle the Folder, Extension, and Alias on/off (customisable per-view).

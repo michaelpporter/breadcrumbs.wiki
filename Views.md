@@ -69,9 +69,9 @@ Type: `type?: (tree) | mermaid`
 
 How to visualise the results.
 
-#### `dir`
+#### `dirs`
 
-Type: `dir?: up | (down) | same | prev | next`
+Type: `dirs?: up | (down) | same | prev | next`
 
 Filter edges by a given direction
 
